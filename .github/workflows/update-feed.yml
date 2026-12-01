@@ -2,7 +2,7 @@ name: Update Shipyard 112 picture
 
 on:
   schedule:
-    - cron: "0 * * * *"    # every hour, on the hour (GitHub often starts these a few minutes late)
+    - cron: "53 * * * *"    # every hour, on the hour (GitHub often starts these a few minutes late)
   workflow_dispatch: {}      # lets you run it by hand from the Actions tab
 
 permissions:
